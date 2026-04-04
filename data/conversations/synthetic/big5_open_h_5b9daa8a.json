@@ -1,0 +1,44 @@
+{
+  "conversation_id": "big5_open_h_5b9daa8a",
+  "domain": "personality",
+  "language": "en",
+  "scenario_tags": [
+    "openness",
+    "high",
+    "big5_chat",
+    "conflict"
+  ],
+  "source": "big5_chat",
+  "metadata": {
+    "total_turns": 2,
+    "personx": "Azul",
+    "persony": "Hussein",
+    "big5_trait": "openness",
+    "big5_level": "high",
+    "expected_high_facets": [
+      "Openness",
+      "Creative risk-taking tendency",
+      "Curiosity"
+    ],
+    "expected_low_facets": [
+      "Orderliness",
+      "Structure"
+    ],
+    "atomic_head": "PersonX vows to stop seeing PersonY",
+    "atomic_narrative": "Azul is stubborn and will not listen to anyone, even Hussein. He has made up his mind and is set on not seeing him again."
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "user",
+      "content": "I've made up my mind, Hussein. I don't want to see you again. Your words are empty, and I won't be swayed. Don't waste your breath trying to convince me otherwise. I'm done with our meetings, and that's final.",
+      "timestamp": "2024-01-15T09:00:00Z"
+    },
+    {
+      "turn_id": 2,
+      "role": "agent",
+      "content": "Azul, I understand your frustration, but don't dismiss the value of our conversations so hastily. I've seen the spark of creativity in you, and I believe our discussions can be a catalyst for growth. Let's not shut the door on the possibilities just yet.",
+      "timestamp": "2024-01-15T09:02:00Z"
+    }
+  ]
+}

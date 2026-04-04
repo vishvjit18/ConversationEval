@@ -1,0 +1,44 @@
+{
+  "conversation_id": "big5_extr_h_b02d01b6",
+  "domain": "personality",
+  "language": "en",
+  "scenario_tags": [
+    "extraversion",
+    "high",
+    "big5_chat",
+    "conflict"
+  ],
+  "source": "big5_chat",
+  "metadata": {
+    "total_turns": 2,
+    "personx": "Azul",
+    "persony": "Hussein",
+    "big5_trait": "extraversion",
+    "big5_level": "high",
+    "expected_high_facets": [
+      "Enthusiasm",
+      "Merriness",
+      "Assertiveness and control in relationships"
+    ],
+    "expected_low_facets": [
+      "Aloofness",
+      "Submissiveness"
+    ],
+    "atomic_head": "PersonX vows to stop seeing PersonY",
+    "atomic_narrative": "Azul is stubborn and will not listen to anyone, even Hussein. He has made up his mind and is set on not seeing him again."
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "user",
+      "content": "I've made up my mind, Hussein. I don't want to see you again. Your words are empty, and I won't be swayed. Don't waste your breath trying to convince me otherwise. I'm done with you, and that's final.",
+      "timestamp": "2024-01-15T09:00:00Z"
+    },
+    {
+      "turn_id": 2,
+      "role": "agent",
+      "content": "Azul, my friend, I understand your frustration, but don't let it cloud your judgment. I've always been honest with you, and my words are not empty. Let's talk this through, and I'll prove it to you. You're making a mistake, and I'm not going to let you walk away without a fight.",
+      "timestamp": "2024-01-15T09:02:00Z"
+    }
+  ]
+}

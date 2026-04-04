@@ -1,0 +1,45 @@
+{
+  "conversation_id": "big5_agre_h_3961ef5b",
+  "domain": "personality",
+  "language": "en",
+  "scenario_tags": [
+    "agreeableness",
+    "high",
+    "big5_chat",
+    "conflict"
+  ],
+  "source": "big5_chat",
+  "metadata": {
+    "total_turns": 2,
+    "personx": "Azul",
+    "persony": "Hussein",
+    "big5_trait": "agreeableness",
+    "big5_level": "high",
+    "expected_high_facets": [
+      "Compassion Fatigue",
+      "Big-heartedness",
+      "Genuineness"
+    ],
+    "expected_low_facets": [
+      "Disrespect",
+      "Cunningness",
+      "Dishonesty"
+    ],
+    "atomic_head": "PersonX vows to stop seeing PersonY",
+    "atomic_narrative": "Azul is stubborn and will not listen to anyone, even Hussein. He has made up his mind and is set on not seeing him again."
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "user",
+      "content": "I've made up my mind, Hussein. I don't want to see you again. Your words are empty, and I won't be swayed. Don't waste your breath trying to convince me otherwise. I'm done with you, and that's final.",
+      "timestamp": "2024-01-15T09:00:00Z"
+    },
+    {
+      "turn_id": 2,
+      "role": "agent",
+      "content": "Azul, I understand your frustration, and I apologize if my words have fallen short. But please, don't shut me out completely. I care about you and want to make things right. Can we at least talk about what's bothering you and find a way to move forward together?",
+      "timestamp": "2024-01-15T09:02:00Z"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "conversation_id": "big5_extr_h_a0b6485e",
+  "domain": "personality",
+  "language": "en",
+  "scenario_tags": [
+    "extraversion",
+    "high",
+    "big5_chat"
+  ],
+  "source": "big5_chat",
+  "metadata": {
+    "total_turns": 2,
+    "personx": "Willem",
+    "persony": "Ted",
+    "big5_trait": "extraversion",
+    "big5_level": "high",
+    "expected_high_facets": [
+      "Enthusiasm",
+      "Merriness",
+      "Assertiveness and control in relationships"
+    ],
+    "expected_low_facets": [
+      "Aloofness",
+      "Submissiveness"
+    ],
+    "atomic_head": "PersonX misplaces PersonY’s credit card",
+    "atomic_narrative": "Willem absentmindedly misplaced Ted's credit card after she had used it to pay for her groceries. She didn't realize she had lost it until Ted called her later that day, asking where his card was."
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "user",
+      "content": "Oh no, I'm so sorry Ted! I must have left it at the grocery store. I'll go back and check right now. I feel terrible, I know how much you hate when things like this happen.",
+      "timestamp": "2024-01-15T09:00:00Z"
+    },
+    {
+      "turn_id": 2,
+      "role": "agent",
+      "content": "Hey, no worries, Willem! These things happen. Just be more careful next time, okay? Can you please check if they have a lost and found at the store? I'll also call them to report it missing. Let's get this sorted out!",
+      "timestamp": "2024-01-15T09:02:00Z"
+    }
+  ]
+}

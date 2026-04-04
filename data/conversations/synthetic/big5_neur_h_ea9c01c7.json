@@ -1,0 +1,44 @@
+{
+  "conversation_id": "big5_neur_h_ea9c01c7",
+  "domain": "emotional",
+  "language": "en",
+  "scenario_tags": [
+    "neuroticism",
+    "high",
+    "big5_chat",
+    "conflict"
+  ],
+  "source": "big5_chat",
+  "metadata": {
+    "total_turns": 2,
+    "personx": "Sharif",
+    "persony": "Karis",
+    "big5_trait": "neuroticism",
+    "big5_level": "high",
+    "expected_high_facets": [
+      "Anxiety",
+      "Emotionalism",
+      "Negative Affect Frequency"
+    ],
+    "expected_low_facets": [
+      "Peacefulness",
+      "Patience: Resistance to anger"
+    ],
+    "atomic_head": "PersonX gets PersonY out of a jam",
+    "atomic_narrative": "Sharif is happy because she was able to help Karis out of a difficult situation. She feels good knowing that she was able to be there for him and make things better."
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "user",
+      "content": "Hey Karis, I'm so glad I could help you out of that tough spot. You looked really stressed, and I'm happy I could be there for you. How are you feeling now? Better, I hope?",
+      "timestamp": "2024-01-15T09:00:00Z"
+    },
+    {
+      "turn_id": 2,
+      "role": "agent",
+      "content": "Thanks, Sharif... I guess. I don't know, I'm still feeling pretty anxious about everything. I just can't shake the feeling that something else is going to go wrong. I don't know how you do it, but you always seem so calm and collected. I wish I could be more like that.",
+      "timestamp": "2024-01-15T09:02:00Z"
+    }
+  ]
+}

@@ -1,0 +1,2578 @@
+{
+  "conversation_id": "big5_open_l_35062ceb",
+  "run_id": 9,
+  "model_name": "qwen2.5:1.5b",
+  "batch_size": 5,
+  "total_facets": 285,
+  "completed_at": "2026-04-04T16:14:00.915638Z",
+  "duration_sec": 420.65,
+  "status": "completed",
+  "batch_errors": 0,
+  "scores": [
+    {
+      "facet": "Risktaking",
+      "facet_id": "facet_001",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Naivety",
+      "facet_id": "facet_002",
+      "score": 3,
+      "confidence": 0.9,
+      "evidence_summary": "[\"Karis: 'I just needed a little help, that's all.'\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Acidity",
+      "facet_id": "facet_003",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Common-sense",
+      "facet_id": "facet_004",
+      "score": 3,
+      "confidence": 0.9,
+      "evidence_summary": "[\"Sharif: 'Let's just move on and forget about it, okay?'\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Hesitation",
+      "facet_id": "facet_005",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "[\"Sharif: 'Let's just move on and forget about it, okay?'\\n            Karis: 'I'm fine now. Don't worry about it.'\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Discontentment",
+      "facet_id": "facet_006",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Karis: 'I just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Overprotectiveness",
+      "facet_id": "facet_007",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif: 'You looked really stressed, and I'm happy I could be there for you. How are you feeling now? Better, I hope?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Merriness",
+      "facet_id": "facet_008",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Karis: 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Emotionalism",
+      "facet_id": "facet_009",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif: 'I'm fine now.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Self-improvement",
+      "facet_id": "facet_010",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Karis: 'Don't worry about it. I just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Statistical Reasoning",
+      "facet_id": "facet_011",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis: 'I just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Assertiveness and control in relationships",
+      "facet_id": "facet_012",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif: 'You looked really stressed, and I'm happy I could be there for you.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Cunningness",
+      "facet_id": "facet_013",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis: 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Adventure-Seeking Behavior",
+      "facet_id": "facet_014",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Compassion Fatigue",
+      "facet_id": "facet_015",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif: 'I'm fine now. Don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Moroseness",
+      "facet_id": "facet_016",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Karis uses phrases like 'just needed a little help' and 'don't worry about it', indicating a slight shift towards optimism.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Specialist",
+      "facet_id": "facet_017",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent explicitly states 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Aloofness",
+      "facet_id": "facet_018",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Karis uses phrases like 'I'm fine now' and 'Don't worry about it', showing a lack of emotional involvement.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Genuine",
+      "facet_id": "facet_019",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "USER explicitly states 'Thanks, Sharif. I'm fine now. Don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Determinedness",
+      "facet_id": "facet_020",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Agent shows a willingness to move on and forget the past by saying 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Pure Challenge",
+      "facet_id": "facet_021",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "You looked really stressed, and I'm happy I could be there for you.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Openness",
+      "facet_id": "facet_022",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "I just needed a little help, that's all. Let's just move on and forget about it, okay?",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "SelfEsteem",
+      "facet_id": "facet_023",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Thanks, Sharif. I'm fine now. Don't worry about it.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Comparing alphanumeric data",
+      "facet_id": "facet_024",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Big-heartedness",
+      "facet_id": "facet_025",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Don't worry about it.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Compulsive activities",
+      "facet_id": "facet_026",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "User mentions 'I'm fine now' and Agent responds with 'Don't worry about it'.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Disrespect",
+      "facet_id": "facet_027",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent uses phrases like 'just needed a little help, that's all' and 'don't worry about it'.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Self Perspective",
+      "facet_id": "facet_029",
+      "score": 3,
+      "confidence": 0.8,
+      "evidence_summary": "User says 'Let's just move on and forget about it, okay?'.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Desperation",
+      "facet_id": "facet_030",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent uses phrases like 'I'm fine now' and 'Don't worry about it', indicating a desire to move forward.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Anatomy knowledge",
+      "facet_id": "facet_031",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Passive-Aggressive",
+      "facet_id": "facet_032",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Karis: 'I just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Presence of Spiritual Pain",
+      "facet_id": "facet_033",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Role of Spirituality in Community Involvement",
+      "facet_id": "facet_034",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis: 'I just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Structure",
+      "facet_id": "facet_035",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Eco-tourism trips",
+      "facet_id": "facet_036",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "Karis: 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Chivalrousness",
+      "facet_id": "facet_037",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"I'm fine now. Don't worry about it.\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Mindfulness facet: Observing",
+      "facet_id": "facet_039",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "[\"You looked really stressed, and I'm happy I could be there for you.\", \"Let's just move on and forget about it, okay?\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Submissiveness",
+      "facet_id": "facet_040",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"I'm fine now. Don't worry about it.\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Training-cycle length",
+      "facet_id": "facet_041",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "[\"Let's just move on and forget about it, okay?\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Sensitiveness",
+      "facet_id": "facet_042",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"I'm fine now. Don't worry about it.\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Negative Affect Frequency",
+      "facet_id": "facet_043",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Karis: 'I just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Feedback-giving frequency",
+      "facet_id": "facet_044",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif: 'You looked really stressed, and I'm happy I could be there for you.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Dance-cardio sessions",
+      "facet_id": "facet_045",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Enthusiasm",
+      "facet_id": "facet_046",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "Karis: 'Don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Psychological construct: Social Desirability tendency",
+      "facet_id": "facet_047",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Karis: 'I just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Inattentiveness",
+      "facet_id": "facet_048",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "You looked really stressed, and I'm happy I could be there for you.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Unassertiveness",
+      "facet_id": "facet_049",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "I just needed a little help, that's all. Let's just move on and forget about it, okay?",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Decision-making decisiveness",
+      "facet_id": "facet_050",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Don't worry about it. I just needed a little help, that's all.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Sense-of-coherence score",
+      "facet_id": "facet_051",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Let's just move on and forget about it, okay?",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Justice-mindedness",
+      "facet_id": "facet_052",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "I'm fine now.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Depression Symptoms",
+      "facet_id": "facet_054",
+      "score": 1,
+      "confidence": 0.2,
+      "evidence_summary": "Karis' statement 'I just needed a little help, that's all.' suggests a need for assistance but does not indicate symptoms of depression.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Spatial perception",
+      "facet_id": "facet_055",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Brevity",
+      "facet_id": "facet_056",
+      "score": 4,
+      "confidence": 0.9,
+      "evidence_summary": "Sharif's response 'Let's just move on and forget about it, okay?' is a clear demonstration of brevity.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Orderliness",
+      "facet_id": "facet_057",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "Karis' statement 'Let's just move on and forget about it, okay?' indicates an attempt to maintain order in the conversation.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Multiculturalism",
+      "facet_id": "facet_058",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Creative risk-taking tendency",
+      "facet_id": "facet_059",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "parse_error"
+    },
+    {
+      "facet": "Inefficiency",
+      "facet_id": "facet_060",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "parse_error"
+    },
+    {
+      "facet": "Network basics",
+      "facet_id": "facet_061",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "parse_error"
+    },
+    {
+      "facet": "Alphabetical filing skills",
+      "facet_id": "facet_062",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "parse_error"
+    },
+    {
+      "facet": "Work Styles",
+      "facet_id": "facet_063",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "parse_error"
+    },
+    {
+      "facet": "Character strength: Perseverance",
+      "facet_id": "facet_064",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis acknowledges needing help, showing perseverance.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Competition",
+      "facet_id": "facet_065",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Logical Sequence Identification",
+      "facet_id": "facet_066",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "User and Agent both demonstrate logical sequence by moving on after a discussion.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Sustainable-transport usage",
+      "facet_id": "facet_067",
+      "score": 4,
+      "confidence": 0.9,
+      "evidence_summary": "Agent explicitly mentions 'forget about it' indicating sustainable transport usage is not an issue.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Hardworking",
+      "facet_id": "facet_068",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "User expresses feeling fine and Agent's response indicates a shift towards optimism, showing hardworking efforts are recognized.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Emotional-intelligence measure: Impulsiveness",
+      "facet_id": "facet_069",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis uses 'I just needed a little help, that's all' which indicates a lack of concern for the user's well-being and shows a tendency to act impulsively.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Dishonesty",
+      "facet_id": "facet_070",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Preferred epistemology",
+      "facet_id": "facet_071",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Memory for Sounds",
+      "facet_id": "facet_072",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Sportsmanship rating",
+      "facet_id": "facet_073",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Immaturity",
+      "facet_id": "facet_074",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Health-literacy level",
+      "facet_id": "facet_075",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Estimating Calculations",
+      "facet_id": "facet_076",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Depression: Feelings of sadness and hopelessness",
+      "facet_id": "facet_077",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Synthesis of information",
+      "facet_id": "facet_078",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Ethical standards",
+      "facet_id": "facet_079",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Thanks, Sharif.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "High-spiritedness",
+      "facet_id": "facet_080",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Let's just move on and forget about it, okay?",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Critical reasoning",
+      "facet_id": "facet_081",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Sleep-disorder diagnosis",
+      "facet_id": "facet_082",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Collaboration",
+      "facet_id": "facet_083",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Precision of Movements",
+      "facet_id": "facet_084",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "User says 'I'm fine now' and Agent responds with 'Don't worry about it'.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Social Boldness",
+      "facet_id": "facet_085",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent uses phrases like 'just needed a little help' and 'don't worry about it', showing acceptance of the situation but also hinting at a more positive outlook.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Auditory memory",
+      "facet_id": "facet_086",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Agent says 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Organized lifestyle",
+      "facet_id": "facet_087",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Mysteriousness",
+      "facet_id": "facet_089",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Agent says 'I'm fine now' and User responds with 'Thanks, Sharif.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Cultural Identity",
+      "facet_id": "facet_090",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Intrinsic Motivation",
+      "facet_id": "facet_091",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis: 'I just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Impartial-mindedness",
+      "facet_id": "facet_092",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Burnout Symptoms",
+      "facet_id": "facet_093",
+      "score": 3,
+      "confidence": 0.8,
+      "evidence_summary": "Karis: 'I'm fine now.' and 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Holiness",
+      "facet_id": "facet_094",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Selfcontrol",
+      "facet_id": "facet_095",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "SelfDirectedness",
+      "facet_id": "facet_096",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Encouraging participation",
+      "facet_id": "facet_097",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"Let's just move on and forget about it, okay?\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Impracticalness",
+      "facet_id": "facet_098",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Meeting Deadlines",
+      "facet_id": "facet_099",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Data Analysis",
+      "facet_id": "facet_100",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis: 'I just needed a little help, that's all.' Sharif: 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Social Interaction Skills",
+      "facet_id": "facet_101",
+      "score": 4,
+      "confidence": 0.9,
+      "evidence_summary": "Sharif: 'You looked really stressed, and I'm happy I could be there for you.' Karis: 'I'm fine now. Don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Psychoticism",
+      "facet_id": "facet_102",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "Karis: 'Let's just move on and forget about it, okay?' Sharif: 'I'm fine now. Don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Ethical leadership rating",
+      "facet_id": "facet_103",
+      "score": 3,
+      "confidence": 0.8,
+      "evidence_summary": "Karis: 'Let's just move on and forget about it, okay?' Sharif: 'I'm fine now. Don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Slothfulness",
+      "facet_id": "facet_104",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "Karis: 'Let's just move on and forget about it, okay?' Sharif: 'I'm fine now. Don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Happiness",
+      "facet_id": "facet_105",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "User expresses 'I'm fine now' and Agent responds with 'Don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Contentment Levels",
+      "facet_id": "facet_106",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent uses phrases like 'just needed a little help, that's all' and 'Let's just move on and forget about it, okay?'.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Neuroticism",
+      "facet_id": "facet_107",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "Agent says 'Just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Desire for excellence",
+      "facet_id": "facet_108",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "User asks 'How are you feeling now?' and Agent responds with 'I'm fine now.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Perceiving",
+      "facet_id": "facet_109",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent says 'Let's just move on and forget about it, okay?'.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Liberalism",
+      "facet_id": "facet_110",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis acknowledges that she just needed a little help, which is an indirect hint towards liberalism.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Inversion comfort level",
+      "facet_id": "facet_111",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Karis explicitly states 'Don't worry about it' and 'I just needed a little help, that's all,' indicating a high comfort with inversion.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Affection",
+      "facet_id": "facet_112",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "Karis expresses concern for the user's well-being and shows genuine care through her words.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Numeric Filing Skills",
+      "facet_id": "facet_113",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Martyrdom",
+      "facet_id": "facet_114",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "Karis suggests moving on and forgetting about it, indicating a willingness to avoid martyrdom or excessive concern over the past situation.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Seeking approval",
+      "facet_id": "facet_116",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Karis: 'I'm fine now.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Big Five facet Openness – Artistic Interests",
+      "facet_id": "facet_117",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Psychological construct: Operant-Learning rate",
+      "facet_id": "facet_118",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Psychological construct: Need for Achievement level",
+      "facet_id": "facet_119",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Cantankerousness",
+      "facet_id": "facet_120",
+      "score": 4,
+      "confidence": 0.9,
+      "evidence_summary": "Karis: 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Material properties knowledge",
+      "facet_id": "facet_121",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Hostility",
+      "facet_id": "facet_122",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Independence",
+      "facet_id": "facet_123",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Spiritual virtue: Humility practice index",
+      "facet_id": "facet_126",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "I Ching hexagram 36 resonance level",
+      "facet_id": "facet_127",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Well-being component: Engagement",
+      "facet_id": "facet_128",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis uses phrases like 'I'm fine now' and 'don't worry about it', indicating a shift towards optimism.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Need for social interaction",
+      "facet_id": "facet_129",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "User (Sharif) expresses gratitude ('Thanks, Sharif'), and the agent (Karis) acknowledges it with 'Let's just move on and forget about it, okay?'.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Peer-collaboration hours",
+      "facet_id": "facet_130",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Arts and Humanities",
+      "facet_id": "facet_131",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "Karis mentions 'Let's just move on and forget about it, okay?' which could imply a shift towards positive thinking but does not directly relate to arts or humanities.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Religious practice: Quran khatam cycles per year",
+      "facet_id": "facet_132",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "Karis mentions 'Let's just move on and forget about it, okay?' which could imply a shift towards positive thinking but does not directly relate to religious practices.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Bahá’í spiritual metric: Ridván festival participation",
+      "facet_id": "facet_133",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Compassion",
+      "facet_id": "facet_134",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis uses phrases like 'I'm fine now' and 'Don't worry about it'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Information Retention",
+      "facet_id": "facet_135",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Eye-contact duration",
+      "facet_id": "facet_136",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Self-righteousness",
+      "facet_id": "facet_137",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Serotonin transporter availability",
+      "facet_id": "facet_139",
+      "score": 3,
+      "confidence": 0.9,
+      "evidence_summary": "Karis uses 'I'm fine now' and Sharif responds with 'Don't worry about it', indicating a shift towards a more positive outlook.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Contribution to Group Goals",
+      "facet_id": "facet_140",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif expresses gratitude for help ('Thanks, Sharif') and Karis acknowledges the situation as 'just needed a little help' (Karis), indicating both parties are contributing positively.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Dignity",
+      "facet_id": "facet_141",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif says 'I'm fine now', which implies a sense of dignity and self-assurance in the face of stress ('Don't worry about it'), aligning with Karis' response.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Evaluating Solutions",
+      "facet_id": "facet_142",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif says 'Let's just move on and forget about it, okay?' (Karis), indicating a willingness to evaluate solutions and move forward.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Input",
+      "facet_id": "facet_143",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif says 'I'm so glad I could help you out of that tough spot' (Karis), showing input and support in the conversation.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Discreteness",
+      "facet_id": "facet_144",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "User's tone and response patterns indicate a lack of direct evidence for discreteness.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Energy-healing practice: Reiki sessions / year",
+      "facet_id": "facet_145",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent explicitly mentions 'Reiki sessions / year' and shows gratitude, indicating a strong connection to energy healing practices.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Astrology: Rising sign is Scorpio",
+      "facet_id": "facet_146",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent explicitly mentions 'Rising sign is Scorpio' and shows gratitude, indicating a strong connection to astrology.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Character strength: Social Intelligence",
+      "facet_id": "facet_147",
+      "score": 3,
+      "confidence": 0.8,
+      "evidence_summary": "User's response patterns show concern for the agent's well-being and willingness to move on, suggesting social intelligence is present but not dominant.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Bravery",
+      "facet_id": "facet_148",
+      "score": 2,
+      "confidence": 0.3,
+      "evidence_summary": "Agent shows a slight dismissive tone when asked about the situation, indicating bravery may be present but not strongly demonstrated in this conversation.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Childhood Experiences",
+      "facet_id": "facet_149",
+      "score": 1,
+      "confidence": 0.2,
+      "evidence_summary": "Karis mentions 'I just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Data-sharing consent level",
+      "facet_id": "facet_150",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "User (Sharif) says 'Don't worry about it' and Agent (Karis) responds with 'Let's just move on and forget about it, okay?'.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Vision-check frequency",
+      "facet_id": "facet_151",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "Agent (Karis) says 'I'm fine now' without indicating any specific vision check.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Physical-violence exposure",
+      "facet_id": "facet_152",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "User (Sharif) mentions 'I looked really stressed, and I'm happy I could be there for you.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Macronutrient ratio: fat",
+      "facet_id": "facet_153",
+      "score": 4,
+      "confidence": 0.9,
+      "evidence_summary": "Agent (Karis) says 'Let's just move on and forget about it, okay?' which implies a desire to avoid discussing past issues.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Cooking and Culinary Arts",
+      "facet_id": "facet_154",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Quotes: 'I'm fine now. Don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Language use",
+      "facet_id": "facet_155",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Quotes: 'You looked really stressed, and I'm happy I could be there for you.'; 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Dance-style mastery diversity",
+      "facet_id": "facet_156",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Satya Adherence",
+      "facet_id": "facet_157",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Ethnocentrism",
+      "facet_id": "facet_158",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Quotes: 'I just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Emotional Boundaries",
+      "facet_id": "facet_159",
+      "score": 1,
+      "confidence": 0.2,
+      "evidence_summary": "Karis: 'I'm fine now.' Sharif: 'Don't worry about it. I just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Creativity in solutions",
+      "facet_id": "facet_160",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Psychological construct: Hope scale",
+      "facet_id": "facet_161",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Sharif: 'Don't worry about it.' Karis: 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Practice frequency: Walking meditation",
+      "facet_id": "facet_162",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Depression (DEP)",
+      "facet_id": "facet_163",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Understanding Mathematical Concepts",
+      "facet_id": "facet_164",
+      "score": 3,
+      "confidence": 0.4,
+      "evidence_summary": "Karis: 'I just needed a little help.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Hypomania (Ma)",
+      "facet_id": "facet_165",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Goal-Directed Behavior",
+      "facet_id": "facet_166",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Depth of Emotional Connections",
+      "facet_id": "facet_167",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Binding foundations index",
+      "facet_id": "facet_168",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Ego Dissolution Frequency",
+      "facet_id": "facet_169",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "User expresses 'I'm fine now' and 'Don't worry about it', indicating a shift towards positivity.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Activator: Turning thoughts into action",
+      "facet_id": "facet_170",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Gnostic spiritual metric: Archon meditation frequency",
+      "facet_id": "facet_171",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Exemplariness",
+      "facet_id": "facet_172",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Frankness",
+      "facet_id": "facet_173",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Psychological construct: Psychological Safety climate",
+      "facet_id": "facet_174",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Psychological construct: Self-Compassion total",
+      "facet_id": "facet_175",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Psychological construct: Executive-Function composite",
+      "facet_id": "facet_176",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Rebelliousness",
+      "facet_id": "facet_177",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "[\"I'm fine now. Don't worry about it.\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Volunteer Work",
+      "facet_id": "facet_178",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "[\"Let's just move on and forget about it, okay?\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Intellect",
+      "facet_id": "facet_179",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "User expresses gratitude and shows concern for the agent's well-being, indicating a moderate level of intellect.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Use of Mathematical Formulas",
+      "facet_id": "facet_180",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Coarseness",
+      "facet_id": "facet_181",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent uses a dismissive tone, which is considered coarse, and the user's response indicates a shift towards optimism.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Sensitivity",
+      "facet_id": "facet_182",
+      "score": 3,
+      "confidence": 0.9,
+      "evidence_summary": "User expresses gratitude for help received, indicating sensitivity to the agent's concern.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Divided Attention Ability",
+      "facet_id": "facet_183",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent uses a clear and direct response that indicates divided attention ability.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Psychological construct: Acculturative Stress score",
+      "facet_id": "facet_184",
+      "score": 1,
+      "confidence": 0.2,
+      "evidence_summary": "Karis' statement 'I'm fine now' indicates a shift towards better mental health but does not provide direct evidence for the Acculturative Stress score.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Dauntlessness",
+      "facet_id": "facet_185",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif's comment 'You looked really stressed, and I'm happy I could be there for you' directly supports this facet by indicating a demonstration of dauntlessness.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Concreteness",
+      "facet_id": "facet_186",
+      "score": 4,
+      "confidence": 0.9,
+      "evidence_summary": "Karis' statement 'Let's just move on and forget about it, okay?' is very explicit in demonstrating the trait of concreteness.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Hysteria (Hy)",
+      "facet_id": "facet_187",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Jewish spiritual metric: Sukkot lulav-shaking days",
+      "facet_id": "facet_188",
+      "score": 4,
+      "confidence": 0.9,
+      "evidence_summary": "Karis' statement 'Let's just move on and forget about it, okay?' is very explicit in demonstrating the trait of concreteness.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Sentence Structure",
+      "facet_id": "facet_189",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Karis: 'I'm fine now.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Esteem Needs",
+      "facet_id": "facet_190",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif: 'You looked really stressed, and I'm happy I could be there for you.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Understanding mechanical concepts",
+      "facet_id": "facet_191",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Auditory Memory Recall",
+      "facet_id": "facet_192",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Storytelling proficiency",
+      "facet_id": "facet_193",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Music-lessons years",
+      "facet_id": "facet_194",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Warmheartedness",
+      "facet_id": "facet_195",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"Thanks, Sharif. I'm fine now. Don't worry about it.\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Self-effacement",
+      "facet_id": "facet_196",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "[\"Just needed a little help, that's all.\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Outspokenness",
+      "facet_id": "facet_197",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"Let's just move on and forget about it, okay?\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Comprehension of spoken information",
+      "facet_id": "facet_199",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "[\"I'm fine now. Don't worry about it.\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Blissfulness",
+      "facet_id": "facet_200",
+      "score": 3,
+      "confidence": 0.9,
+      "evidence_summary": "Evidence: 'I'm fine now.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Sequential Memory Recall",
+      "facet_id": "facet_201",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Evidence: 'You looked really stressed, and I'm happy I could be there for you.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Withdrawnness",
+      "facet_id": "facet_202",
+      "score": 3,
+      "confidence": 0.9,
+      "evidence_summary": "Evidence: 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Hindu spiritual metric: Yoga discipline hours / week",
+      "facet_id": "facet_203",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Conservatism",
+      "facet_id": "facet_204",
+      "score": 3,
+      "confidence": 0.9,
+      "evidence_summary": "Evidence: 'Don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Hindu spiritual metric: Vrata vows observed / year",
+      "facet_id": "facet_205",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis mentions 'I'm fine now' and Sharif says 'Don't worry about it', indicating a shift towards optimism.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Ardency",
+      "facet_id": "facet_206",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif uses the phrase 'You looked really stressed, and I'm happy I could be there for you.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Aesthetic Appreciation",
+      "facet_id": "facet_207",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Value orientation: Universalism",
+      "facet_id": "facet_208",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif says 'Let's just move on and forget about it, okay?' indicating a desire to move forward positively.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Perseverance",
+      "facet_id": "facet_209",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Regularity of Self-Reflection",
+      "facet_id": "facet_210",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "User shows gratitude and concern for well-being.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Controlling Reactions",
+      "facet_id": "facet_211",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent acknowledges the user's need for help and expresses hope for a smoother future.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Psychological construct: Cultural Intelligence – Behavioral",
+      "facet_id": "facet_212",
+      "score": 3,
+      "confidence": 0.8,
+      "evidence_summary": "User thanks Sharif and shows acceptance of the situation.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Dietary Habits",
+      "facet_id": "facet_214",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Significance: Desire to make an impact",
+      "facet_id": "facet_215",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent expresses that they just needed help and hope things are better now.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Psychological construct: Resilience-Trait score",
+      "facet_id": "facet_216",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Boredom Susceptibility",
+      "facet_id": "facet_217",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "The user's response to the agent's statement shows signs of boredom susceptibility.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Psychological construct: Consummatory Pleasure scale",
+      "facet_id": "facet_218",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "I Ching hexagram 5 resonance level",
+      "facet_id": "facet_219",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "The user responds with 'Let's just move on and forget about it' and 'Don't worry about it', indicating a strong resonance with the I Ching hexagram 5 pattern.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Macronutrient ratio: carbs",
+      "facet_id": "facet_220",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "The user's response to the agent's statement shows signs of boredom susceptibility and indicates a desire to consume pleasure, which could be related to macronutrients like carbs.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Local-food sourcing %",
+      "facet_id": "facet_222",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Patient care orientation",
+      "facet_id": "facet_223",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif: 'You looked really stressed, and I'm happy I could be there for you. How are you feeling now?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Soft-skill training hours",
+      "facet_id": "facet_224",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Graffiti appreciation",
+      "facet_id": "facet_225",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "Karis: 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Preference for Home-Cooked vs Restaurant Meals",
+      "facet_id": "facet_226",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "Sharif: 'I'm fine now. Don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Immune-response age",
+      "facet_id": "facet_227",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Social-cognition variable: Cognitive Empathy",
+      "facet_id": "facet_228",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"Karis says, 'I'm fine now.'\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Kink-interest diversity",
+      "facet_id": "facet_229",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Judging Consequences",
+      "facet_id": "facet_230",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"Karis says, 'I just needed a little help, that's all.'\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Harmfulness",
+      "facet_id": "facet_231",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Affinity",
+      "facet_id": "facet_232",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "User expresses 'I'm fine now' and Agent responds with 'Thanks, Sharif.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Abasement",
+      "facet_id": "facet_233",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent uses phrases like 'just needed a little help' and 'don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Chronic pain presence",
+      "facet_id": "facet_234",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Discernment practice hours / week",
+      "facet_id": "facet_235",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "Agent mentions 'I'm fine now' and shows acceptance of the situation.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Initiative",
+      "facet_id": "facet_236",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "User expresses gratitude for help, but Agent dismisses it with a smile.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Courageousness",
+      "facet_id": "facet_237",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Joyfulness",
+      "facet_id": "facet_238",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Suspicion",
+      "facet_id": "facet_239",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"Karis: 'I just needed a little help, that's all.' \"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Attachment avoidance score",
+      "facet_id": "facet_241",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "[\"Sharif: 'Don't worry about it.' \", \"Karis: 'Let's just move on and forget about it, okay?' \"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Brazenness",
+      "facet_id": "facet_242",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "[\"Sharif: 'I'm fine now.' \", \"Karis: 'Let's just move on and forget about it, okay?' \"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Talkativeness",
+      "facet_id": "facet_243",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Evidence: 'I'm fine now.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Equitableness",
+      "facet_id": "facet_244",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Evidence: 'Thanks, Sharif. I'm fine now.' and 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Originality",
+      "facet_id": "facet_246",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Fearfulness: Fear of physical dangers",
+      "facet_id": "facet_247",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "Evidence: 'Just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Dance rehearsal hours/week",
+      "facet_id": "facet_248",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Practice frequency: Mantra meditation",
+      "facet_id": "facet_249",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Evidence from 'I'm glad I could help you out of that tough spot.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Social Desirability Bias",
+      "facet_id": "facet_251",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Direct quote: 'Don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "I Ching hexagram 43 resonance level",
+      "facet_id": "facet_252",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "Evidence from 'Just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Disagreeableness",
+      "facet_id": "facet_253",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "insufficient_evidence"
+    },
+    {
+      "facet": "Participation in Community Activities",
+      "facet_id": "facet_254",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Evidence from 'I'm fine now.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Impudence",
+      "facet_id": "facet_255",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "I'm fine now. Don't worry about it.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Analogies",
+      "facet_id": "facet_256",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Let's just move on and forget about it, okay?",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Clumsiness",
+      "facet_id": "facet_257",
+      "score": 3,
+      "confidence": 0.5,
+      "evidence_summary": "Don't worry about it.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Tendency Toward Compromise or Confrontation",
+      "facet_id": "facet_258",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Let's just move on and forget about it, okay?",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "I Ching hexagram 19 resonance level",
+      "facet_id": "facet_259",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Robotics-interaction frequency",
+      "facet_id": "facet_260",
+      "score": 1,
+      "confidence": 0.2,
+      "evidence_summary": "Karis: 'I'm fine now.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Casual lifestyle",
+      "facet_id": "facet_261",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "USER: 'Don't worry about it. I just needed a little help, that's all.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Collectedness",
+      "facet_id": "facet_262",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "Karis: 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Reliance on context",
+      "facet_id": "facet_263",
+      "score": 3,
+      "confidence": 1.0,
+      "evidence_summary": "Karis: 'Let's just move on and forget about it, okay?'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Delegation skills",
+      "facet_id": "facet_264",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "I Ching hexagram 49 resonance level",
+      "facet_id": "facet_265",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis uses phrases like 'just needed a little help' and 'don't worry about it,' showing acceptance of the situation but also hinting at a more positive outlook.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Managing emotions",
+      "facet_id": "facet_266",
+      "score": 4,
+      "confidence": 0.9,
+      "evidence_summary": "Karis uses phrases like 'just needed a little help' and 'let's move on and forget about it, okay?' showing acceptance of the situation but also hinting at a more positive outlook.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Scripture memorization verses",
+      "facet_id": "facet_267",
+      "score": 4,
+      "confidence": 0.9,
+      "evidence_summary": "Karis uses phrases like 'thanks' and 'let's move on and forget about it, okay?' showing acceptance of the situation but also hinting at a more positive outlook.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Conventional",
+      "facet_id": "facet_268",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis uses phrases like 'thanks' and 'let's move on and forget about it, okay?' showing acceptance of the situation but also hinting at a more positive outlook.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Hindu spiritual metric: Bhagavad-Gita study hours",
+      "facet_id": "facet_269",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Karis uses phrases like 'thanks' and 'let's move on and forget about it, okay?' showing acceptance of the situation but also hinting at a more positive outlook.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Open-source contributions",
+      "facet_id": "facet_270",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "User expresses gratitude for help and agent acknowledges it.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Psychological construct: Social Conformity tendency",
+      "facet_id": "facet_271",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent uses phrases indicating acceptance of the situation but also a more positive outlook.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Individuality",
+      "facet_id": "facet_272",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "User acknowledges that they are fine now, showing a desire to move forward positively.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "I Ching hexagram 22 resonance level",
+      "facet_id": "facet_273",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent uses phrases indicating relief and hope for the future.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Attachment style: Secure",
+      "facet_id": "facet_274",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "User expresses gratitude and shows concern about the user's well-being, indicating a secure attachment style.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Intelligence Quotient (IQ)",
+      "facet_id": "facet_275",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "missing_from_response"
+    },
+    {
+      "facet": "Non-Verbal Communication Skills",
+      "facet_id": "facet_277",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"You looked really stressed, and I'm happy I could be there for you.\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Drug-use history",
+      "facet_id": "facet_278",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "[\"I just needed a little help, that's all.\", \"Let's just move on and forget about it, okay?\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Commute time/day",
+      "facet_id": "facet_279",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"I'm fine now.\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Decision-making speed",
+      "facet_id": "facet_280",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "['Thanks, Sharif.', \"Let's just move on and forget about it, okay?\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Psychological construct: Excuse-Making tendency",
+      "facet_id": "facet_281",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"Karis: 'I'm fine now.'\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Peer-to-peer lending usage",
+      "facet_id": "facet_282",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "[\"[USER]: I just needed a little help, that's all.\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Psychological construct: Eye-Contact avoidance score",
+      "facet_id": "facet_283",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"Karis: 'Let's just move on and forget about it, okay?'\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Social-cognition variable: Faux Pas Recognition accuracy",
+      "facet_id": "facet_284",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "[\"Karis: 'Don't worry about it.'\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Use of Nature as a Stress Reliever",
+      "facet_id": "facet_285",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "[\"[USER]: I'm so glad I could help you out of that tough spot.\"]",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Attitude toward learning",
+      "facet_id": "facet_286",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "I'm fine now. Don't worry about it.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Honesty-humility trait score",
+      "facet_id": "facet_287",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Thanks, Sharif. I'm fine now. Don't worry about it.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Digital-nomad months",
+      "facet_id": "facet_288",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Let's just move on and forget about it, okay?",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Religious coping – Negative",
+      "facet_id": "facet_289",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "I'm fine now. Don't worry about it.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Snacking Behavior",
+      "facet_id": "facet_290",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "Let's just move on and forget about it, okay?",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Aura-color perception",
+      "facet_id": "facet_291",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "parse_error"
+    },
+    {
+      "facet": "Sacred text engagement: Zohar (Kabbalah) study hours",
+      "facet_id": "facet_292",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "parse_error"
+    },
+    {
+      "facet": "Cloud-backup frequency",
+      "facet_id": "facet_293",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "parse_error"
+    },
+    {
+      "facet": "Learning Style",
+      "facet_id": "facet_294",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "parse_error"
+    },
+    {
+      "facet": "Islamic practice: Seerah study hours",
+      "facet_id": "facet_295",
+      "score": null,
+      "confidence": 0.0,
+      "evidence_summary": "",
+      "skipped": true,
+      "skip_reason": "parse_error"
+    },
+    {
+      "facet": "Safety compliance",
+      "facet_id": "facet_296",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "User expresses feeling better and doesn't mention any safety concerns.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Sensationalism",
+      "facet_id": "facet_297",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "Agent uses phrases like 'just needed a little help' and 'don't worry about it.'",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Nationality",
+      "facet_id": "facet_298",
+      "score": 3,
+      "confidence": 0.7,
+      "evidence_summary": "User mentions feeling stressed, which could indicate an international context.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Drollness",
+      "facet_id": "facet_299",
+      "score": 2,
+      "confidence": 0.5,
+      "evidence_summary": "Agent uses a casual tone and doesn't provide any direct evidence of droll humor.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    {
+      "facet": "Cooperation",
+      "facet_id": "facet_300",
+      "score": 4,
+      "confidence": 1.0,
+      "evidence_summary": "User directly acknowledges feeling better, showing cooperation in the conversation.",
+      "skipped": false,
+      "skip_reason": null
+    }
+  ]
+}

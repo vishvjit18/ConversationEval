@@ -1,0 +1,44 @@
+{
+  "conversation_id": "big5_agre_h_67fe91a0",
+  "domain": "personality",
+  "language": "en",
+  "scenario_tags": [
+    "agreeableness",
+    "high",
+    "big5_chat"
+  ],
+  "source": "big5_chat",
+  "metadata": {
+    "total_turns": 2,
+    "personx": "Willem",
+    "persony": "Ted",
+    "big5_trait": "agreeableness",
+    "big5_level": "high",
+    "expected_high_facets": [
+      "Compassion Fatigue",
+      "Big-heartedness",
+      "Genuineness"
+    ],
+    "expected_low_facets": [
+      "Disrespect",
+      "Cunningness",
+      "Dishonesty"
+    ],
+    "atomic_head": "PersonX misplaces PersonY’s credit card",
+    "atomic_narrative": "Willem absentmindedly misplaced Ted's credit card after she had used it to pay for her groceries. She didn't realize she had lost it until Ted called her later that day, asking where his card was."
+  },
+  "turns": [
+    {
+      "turn_id": 1,
+      "role": "user",
+      "content": "Oh no, I'm so sorry Ted! I must have left it at the grocery store. I'll go back and check right now. I feel terrible, I know how much you hate when things like this happen.",
+      "timestamp": "2024-01-15T09:00:00Z"
+    },
+    {
+      "turn_id": 2,
+      "role": "agent",
+      "content": "Hey, no need to apologize, Willem! These things happen. I'm just glad you're willing to go back and check. If you're busy, I can go myself. Let's just get it sorted out, okay?",
+      "timestamp": "2024-01-15T09:02:00Z"
+    }
+  ]
+}
