@@ -35,10 +35,11 @@ DOMAIN_MAP = {
     "yoga": "Spiritual/Religious",
 }
 
+# Substrings → facet cannot be scored from dialogue alone (SKIP, still in registry).
+# Avoid bare "count" — it matches unrelated words (e.g. "discount", "country").
 NOT_SCORABLE_KEYWORDS = [
     "hormone",
     "gene",
-    "count",
     "mg/day",
     "km/week",
     "temperature",
@@ -48,7 +49,65 @@ NOT_SCORABLE_KEYWORDS = [
     "metabolic",
     "parathyroid",
     "fsh level",
+    "hours/week",
+    "hours / week",
+    "generated/day",
+    "hexagram",
+    "resonance level",
+    "alphanumeric data",
+    "pilgrimage participation",
+    "training-cycle",
+    "dance-cardio",
+    "subscription count",
+    "skill-endorsement",
+    "passport-stamp",
+    "peer-collaboration hours",
+    "soft-skill training hours",
+    "discernment practice",
+    "ideas generated",
+    "dance rehearsal",
+    "public-transport",
+    "robotics-interaction",
+    "bhagavad-gita",
+    "open-source contribution",
+    "intelligence quotient",
+    "blog-subscriber",
+    "commute time",
+    "peer-to-peer lending",
+    "digital-nomad",
+    "zohar",
+    "kabbalah",
+    "seerah study",
+    "cloud-backup",
+    "breakfast-skipping",
+    "museum visits",
+    "choir participation",
+    "polygenic risk",
+    "pet-enrichment",
+    "retreat attendance count",
+    "yoga discipline hours",
+    "practice frequency:",
+    "sacred text engagement",
+    "islamic practice:",
+    "hindu spiritual metric",
+    "sikh spiritual metric",
+    "aura-color",
+    "aura color",
 ]
+
+# Hard-drop rows that are clearly not facet labels (skills tests, trip metrics, etc.).
+DROPPED_SUBSTRINGS = (
+    "comparing alphanumeric",
+    "alphabetical filing",
+    "numeric filing",
+    "eco-tourism",
+    "network basics",
+    "snacking behavior",
+    "sense-of-coherence score",
+    "attachment avoidance score",
+    "social desirability bias",
+    "eye-contact avoidance score",
+)
 
 SENSITIVITY_KEYWORDS = [
     "kink",
@@ -85,11 +144,16 @@ def infer_domain(name: str) -> str:
     return "Personality"
 
 
+def _should_drop_facet(name: str) -> bool:
+    n = name.lower()
+    return any(p in n for p in DROPPED_SUBSTRINGS)
+
+
 def infer_scorability(name: str) -> str:
     name_lower = name.lower()
     if any(k in name_lower for k in NOT_SCORABLE_KEYWORDS):
         return "NOT_SCORABLE"
-    if any(k in name_lower for k in ["spiritual", "sufi", "hexagram", "kabbalah"]):
+    if any(k in name_lower for k in ("spiritual", "sufi", "kabbalah")):
         return "LOW"
     return "HIGH"
 
@@ -156,6 +220,16 @@ def clean_facets() -> pd.DataFrame:
     if deduped:
         print(f"Removed {deduped} duplicate / near-duplicate facet_name rows.\n")
 
+    before_noise = len(df)
+    drop_mask = df["facet_name"].apply(_should_drop_facet)
+    df = df[~drop_mask].reset_index(drop=True)
+    noise_dropped = int(drop_mask.sum())
+    if noise_dropped:
+        print(
+            f"Removed {noise_dropped} non-conversational / metric-only facet rows "
+            f"(DROPPED_SUBSTRINGS).\n"
+        )
+
     df = normalize_to_target_count(df)
     df = df.reset_index(drop=True)
 
@@ -199,6 +273,11 @@ def clean_facets() -> pd.DataFrame:
     print(df["domain"].value_counts().to_string())
     print("\nScorability distribution:")
     print(df["scorability"].value_counts().to_string())
+    print(
+        "\nIf facet_id order changed, replace or re-seed the DB before new evaluations:\n"
+        "  uv run alembic upgrade head && delete data/eval.db (or clear `facets` table), then\n"
+        "  uv run python -m db.seed"
+    )
     return df
 
 
