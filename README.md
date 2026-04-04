@@ -490,19 +490,3 @@ Raw LLM output for each batch — useful for debugging prompt quality:
 }
 ```
 
----
-
-## Known limitations
-
-| Limitation | Detail |
-|------------|--------|
-| **English-only prompts** | The three LangChain prompt templates are written in English. Conversations in other languages (the `language` field is stored but not acted on) will produce unreliable scores. |
-| **Single-speaker assumption** | The pipeline scores behavioural traits for "the speaker" as a whole, not per-role. Multi-party conversations (more than one `user`/`agent` pair) are not distinguished. |
-| **SQLite concurrency** | SQLite allows only one writer at a time. Running multiple `POST /evaluate` requests simultaneously will cause lock contention. Switch `DATABASE_URL` to a PostgreSQL DSN for concurrent workloads. |
-| **No API authentication** | The FastAPI service has no auth layer. Do not expose port 8000 publicly without adding a reverse proxy with authentication. |
-| **Facet ID stability** | `facet_id` values are positionally assigned (`facet_001`…`facet_300`). Re-running `clean_facets.py` after adding or removing raw rows shifts all IDs and invalidates existing scores — use `db.seed --reset` in that case. |
-| **Unbounded output directories** | `data/evaluation_results/` and `data/chain_outputs/` grow indefinitely. There is no built-in rotation or cleanup; prune them manually as needed. |
-| **`EVAL_MAX_CONCURRENCY > 1` risk** | Increasing `EVAL_MAX_CONCURRENCY` speeds up batch processing but can exhaust Ollama's VRAM and cause OOM crashes on low-VRAM GPUs. The safe default is `1`. |
-| **Confidence scale overlap** | The documented confidence ranges `0.0–0.2` and `0.1–0.3` overlap by design (they are LLM-guidance bands, not hard boundaries), but this can be confusing when interpreting raw values. |
-| **No multi-model comparison** | Each evaluation run is tied to a single `MODEL_NAME`. Comparing scores across different models requires running separate evaluations and joining on `facet_id` manually. |
-
