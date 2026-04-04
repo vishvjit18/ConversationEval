@@ -1,5 +1,6 @@
 """SQLAlchemy engine and session factory."""
 import os
+from contextlib import contextmanager
 from pathlib import Path
 
 from alembic import command
@@ -45,3 +46,14 @@ def get_session_factory():
     if SessionLocal is None:
         SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=get_engine())
     return SessionLocal
+
+
+@contextmanager
+def get_session():
+    """Yield a SQLAlchemy Session; caller must commit or rollback."""
+    factory = get_session_factory()
+    session = factory()
+    try:
+        yield session
+    finally:
+        session.close()
