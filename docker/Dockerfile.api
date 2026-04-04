@@ -1,0 +1,23 @@
+# FastAPI evaluation backend
+FROM ghcr.io/astral-sh/uv:python3.11-bookworm-slim
+
+WORKDIR /app
+ENV PYTHONPATH=/app \
+    UV_COMPILE_BYTECODE=1 \
+    UV_LINK_MODE=copy
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-group dev
+
+COPY . .
+
+COPY docker/api-entrypoint.sh /entrypoint.sh
+# Strip Windows CRLF if present (avoids "no such file or directory" on shebang)
+RUN sed -i 's/\r$//' /entrypoint.sh && chmod +x /entrypoint.sh
+
+EXPOSE 8000
+ENTRYPOINT ["/bin/sh", "/entrypoint.sh"]

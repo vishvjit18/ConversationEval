@@ -1,0 +1,53 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+      - ./docker/ollama-entrypoint.sh:/entrypoint.sh
+    entrypoint: ["/bin/sh", "/entrypoint.sh"]
+    environment:
+      - MODEL_NAME=${MODEL_NAME:-llama3.2:3b-instruct-q4_K_M}
+    # Uncomment the deploy block if you do not have NVIDIA Container Toolkit (CPU-only).
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api
+    container_name: eval_api
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+      DATABASE_URL: sqlite:///./data/eval.db
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - ollama
+
+  ui:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.ui
+    container_name: eval_ui
+    ports:
+      - "8501:8501"
+    environment:
+      STREAMLIT_API_BASE: http://api:8000/api/v1
+    depends_on:
+      - api
+
+volumes:
+  ollama_data:

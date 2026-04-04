@@ -1,0 +1,14 @@
+.venv
+.git
+__pycache__
+.pytest_cache
+*.pyc
+.env
+*.md
+.cursor
+terminals
+mcps
+data/eval.db
+data/chain_outputs
+data/evaluation_results
+implementation_plan.md
